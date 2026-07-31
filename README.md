@@ -8,6 +8,10 @@ The dashboard provides interactive visualizations to explore team performance, p
 
 ---
 
+## Streamlmit dashbaord link
+
+https://ipl-data-visualization-j7vjogyffgslfhqchlv3mm.streamlit.app/
+
 ## 🎯 Objectives
 
 - Analyze IPL matches across seasons
